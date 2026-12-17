@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://monkeycoding.com/sitemap-index.xml
+Sitemap: https://monkeycoding.com/sitemap.xml
